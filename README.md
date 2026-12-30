@@ -69,8 +69,8 @@ The test questions were generated from the same knowledge base, so the score say
 
 ## Run it
 
-1. Open the notebook in Google Colab and set `OPENAI_API_KEY` as an environment variable. The code uses 2024 library versions and may need pinning.
-2. Frontend: create your own Firebase project, run `flutterfire configure` in `frontend/`, store your backend URL in Firestore at `env/api` (field `api_url`), then `flutter run -d chrome`.
+1. Open the notebook in Google Colab and copy `.env.example` to `.env`, fill in `OPENAI_API_KEY` and upload it next to the notebook. The code uses 2024 library versions and may need pinning.
+2. Frontend: create your own Firebase project, copy `frontend/.env.example` to `frontend/.env` and fill in your web app values, store your backend URL in Firestore at `env/api` (field `api_url`), then `flutter run -d chrome --dart-define-from-file=.env`.
 
 ## Author
 
